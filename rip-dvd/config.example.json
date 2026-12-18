@@ -1,0 +1,12 @@
+{
+  "movieDir": "\\\\YOUR-NAS\\Plex\\Movies",
+  "tvDir": "\\\\YOUR-NAS\\Plex\\TV Shows",
+  "movieLayout": "folder",
+  "plexUrl": "http://YOUR-PLEX-SERVER:32400",
+  "plexToken": "",
+  "drive": "",
+  "workDir": "",
+  "logDir": "",
+  "makeMkvPath": "",
+  "handBrakePath": ""
+}
